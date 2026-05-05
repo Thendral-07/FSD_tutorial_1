@@ -1,16 +1,69 @@
-# React + Vite
+# Student Feedback Application
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, responsive, and minimalist web application built with **React.js** and **Vite**. This application allows students to submit their feedback via a controlled form and view all submitted responses in a dynamically updated list.
 
-Currently, two official plugins are available:
+## ✨ Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Controlled Feedback Form**: Captures Student Name, Email ID, Contact No., and Feedback Message using React functional components and state.
+- **Dynamic Feedback List**: Displays all submitted feedback as clean, modern cards that update instantly upon submission.
+- **Form Reset**: Automatically clears form fields after successful submission to enhance user experience.
+- **Premium Minimalist UI**: Built with a "less is more" philosophy, featuring clean typography, subtle shadows, and a responsive layout.
+- **Responsive Design**: Works seamlessly across desktops, tablets, and mobile devices.
 
-## React Compiler
+## 🚀 Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **React.js**: Frontend framework for building functional components.
+- **Vite**: Ultra-fast build tool and development server.
+- **CSS3**: Custom vanilla CSS for a premium minimalist aesthetic.
+- **Lucide React**: For sleek, modern iconography.
 
-## Expanding the ESLint configuration
+## 📦 Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Prerequisites
+
+- Node.js (v18.0.0 or higher)
+- npm or yarn
+
+### Installation
+
+1. **Clone the repository**:
+   ```bash
+   git clone <YOUR_REPOSITORY_URL>
+   cd student-feedback-app
+   ```
+
+2. **Install dependencies**:
+   ```bash
+   npm install
+   ```
+
+3. **Start the development server**:
+   ```bash
+   npm run dev
+   ```
+
+4. **Open your browser**:
+   Navigate to `http://localhost:5173` to see the application in action.
+
+## 📁 Project Structure
+
+```text
+student-feedback-app/
+├── src/
+│   ├── components/
+│   │   ├── FeedbackForm.jsx  # Controlled form component
+│   │   └── FeedbackList.jsx  # Display list component
+│   ├── App.jsx               # Main state management component
+│   ├── index.css             # Global styles and design system
+│   └── main.jsx              # Application entry point
+├── public/                   # Static assets
+└── package.json              # Project dependencies and scripts
+```
+
+## 📝 License
+
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
+---
+
+Built with ❤️ by Antigravity
