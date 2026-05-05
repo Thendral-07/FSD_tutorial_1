@@ -19,7 +19,7 @@ const FeedbackForm = ({ onAddFeedback }) => {
 
   const handleSubmit = (e) => {
     e.preventDefault();
-    
+
     // Simple validation
     if (!formData.name || !formData.email || !formData.message) {
       alert('Please fill in all required fields');
@@ -54,7 +54,7 @@ const FeedbackForm = ({ onAddFeedback }) => {
               name="name"
               value={formData.name}
               onChange={handleChange}
-              placeholder="John Doe"
+              placeholder="Rajesh"
               required
             />
           </div>
@@ -68,7 +68,7 @@ const FeedbackForm = ({ onAddFeedback }) => {
             name="email"
             value={formData.email}
             onChange={handleChange}
-            placeholder="john@example.com"
+            placeholder="rajesh@gmail.com"
             required
           />
         </div>
@@ -81,7 +81,7 @@ const FeedbackForm = ({ onAddFeedback }) => {
             name="contact"
             value={formData.contact}
             onChange={handleChange}
-            placeholder="+1 234 567 890"
+            placeholder="+91 8524561231"
           />
         </div>
 
